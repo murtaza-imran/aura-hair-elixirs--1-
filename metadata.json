@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Luxury Hair Oils",
+  "description": "An exquisite, high-end digital flagship boutique for Aurelia Botanical Elixirs, offering a curated collection of ten god-level premium organic hair oils designed for ultimate hair rejuvenation, growth, and scalp health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

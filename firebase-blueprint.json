@@ -1,0 +1,69 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Registered and authenticated user profiles",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "description": "Owner email address" },
+        "fullName": { "type": "string", "description": "Owner displayed display name" },
+        "avatarUrl": { "type": "string", "description": "Address reference for the profile avatar picture" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "fullName", "avatarUrl"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Product ratings and comments",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "description": "Target product identifier" },
+        "userId": { "type": "string", "description": "The UID matching reviewer" },
+        "userName": { "type": "string", "description": "The custom registered name representing writer" },
+        "userAvatar": { "type": "string", "description": "Reviewer avatar icon" },
+        "rating": { "type": "number", "description": "Star rating out of five" },
+        "comment": { "type": "string", "description": "Review text details" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "productId",
+        "userId",
+        "userName",
+        "userAvatar",
+        "rating",
+        "comment",
+        "createdAt"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Historical transactional records",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "The UID matching the customer who ordered" },
+        "items": { "type": "array", "description": "Array of products ordered with quantities" },
+        "subtotal": { "type": "number" },
+        "discount": { "type": "number" },
+        "shippingFee": { "type": "number" },
+        "total": { "type": "number" },
+        "date": { "type": "string", "description": "Detailed chronological purchase date string" },
+        "status": { "type": "string", "enum": ["Processing", "Shipped", "Delivered"] }
+      },
+      "required": ["userId", "items", "subtotal", "total", "date", "status"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "User account objects mapped by Auth UID"
+    },
+    "reviews/{reviewId}": {
+      "schema": "Review",
+      "description": "Review nodes stored in flat space with indexes"
+    },
+    "orders/{orderId}": {
+      "schema": "Order",
+      "description": "Order records mapped by Order identifier"
+    }
+  }
+}

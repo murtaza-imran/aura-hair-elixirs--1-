@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090503;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #271404;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #78350f;
+}
+
+/* Light Theme - comprehensive styles */
+html:not(.dark) {
+  background-color: #faf5f3;
+  color: #090503;
+}
+
+html:not(.dark) body {
+  background-color: #faf5f3;
+  color: #090503;
+}
+
+html:not(.dark) #app-viewport {
+  background-color: #faf5f3;
+  color: #090503;
+}
+
+/* Navbar */
+html:not(.dark) #navbar-main {
+  background-color: rgba(250, 245, 243, 0.95);
+  border-bottom-color: #e7e5e4;
+}
+
+/* Background colors */
+html:not(.dark) .bg-stone-950 {
+  background-color: #faf5f3 !important;
+}
+
+html:not(.dark) .bg-stone-900 {
+  background-color: #f5f5f4 !important;
+}
+
+/* Text colors */
+html:not(.dark) .text-stone-100,
+html:not(.dark) h1, html:not(.dark) h2, html:not(.dark) h3, 
+html:not(.dark) h4, html:not(.dark) h5, html:not(.dark) h6 {
+  color: #1c1917 !important;
+}
+
+html:not(.dark) .text-stone-200 {
+  color: #292524 !important;
+}
+
+html:not(.dark) .text-stone-300 {
+  color: #32302e !important;
+}
+
+html:not(.dark) .text-stone-400 {
+  color: #575350 !important;
+}
+
+html:not(.dark) .text-stone-500,
+html:not(.dark) .text-stone-600 {
+  color: #78716c !important;
+}
+
+/* Amber colors in light mode */
+html:not(.dark) .text-amber-400,
+html:not(.dark) .text-amber-500 {
+  color: #d97706 !important;
+}
+
+html:not(.dark) .bg-amber-500\/5 {
+  background-color: #fef3c7 !important;
+}
+
+/* Border colors */
+html:not(.dark) .border-amber-950\/20,
+html:not(.dark) .border-amber-950\/10,
+html:not(.dark) .border-amber-950\/15,
+html:not(.dark) .border-amber-950\/50,
+html:not(.dark) .border-amber-950\/25,
+html:not(.dark) .border-stone-800 {
+  border-color: #e7e5e4 !important;
+}
+
+/* Divide colors */
+html:not(.dark) .divide-amber-950\/10,
+html:not(.dark) .divide-amber-950\/5 {
+  border-color: #e7e5e4 !important;
+}
+
+/* Input styles */
+html:not(.dark) input,
+html:not(.dark) textarea,
+html:not(.dark) select {
+  background-color: #e7e5e4;
+  color: #1c1917;
+  border-color: #d6d3d1;
+}
+
+html:not(.dark) input::placeholder,
+html:not(.dark) textarea::placeholder {
+  color: #78716c;
+}
+
+/* Button text in light mode */
+html:not(.dark) button .text-stone-300 {
+  color: #575350 !important;
+}
+
+html:not(.dark) button .text-stone-400 {
+  color: #78716c !important;
+}
+
+/* Hero section in light mode */
+html:not(.dark) #hero-showcase {
+  background: linear-gradient(to bottom, #fdfcf9, #faf5f3) !important;
+}
+
+/* Why Choose Us section in light mode */
+html:not(.dark) #why-choose-us {
+  background-color: #fdfcf9 !important;
+}
+
+/* Featured products section in light mode */
+html:not(.dark) #featured-oils {
+  background: linear-gradient(to bottom, #fdfcf9, #faf5f3) !important;
+}
+
+/* Formula pillars section in light mode */
+html:not(.dark) #formula-pillars {
+  background-color: #fdfcf9 !important;
+}
+
+/* How to use section in light mode */
+html:not(.dark) #how-to-use-guide {
+  background-color: #fdfcf9 !important;
+}
+
+/* Testimonials section in light mode */
+html:not(.dark) #testimonials {
+  background: linear-gradient(to bottom, #fdfcf9, #faf5f3) !important;
+}
+
+/* Cart page in light mode */
+html:not(.dark) #cart-root,
+html:not(.dark) #wishlist-root {
+  background-color: #faf5f3;
+}
+
+html:not(.dark) #cart-root .text-stone-100 {
+  color: #1c1917;
+}
+
+html:not(.dark) #cart-root .text-stone-200 {
+  color: #292524;
+}
+
+html:not(.dark) #cart-root .text-stone-300 {
+  color: #32302e;
+}
+
+html:not(.dark) #cart-root .text-stone-400 {
+  color: #575350;
+}
+
+html:not(.dark) #cart-root .text-stone-500 {
+  color: #78716c;
+}
+
+/* Product cards in light mode */
+html:not(.dark) .bg-gradient-to-b.from-stone-900 {
+  background-color: #f5f5f4 !important;
+}
+
+html:not(.dark) .border-amber-500\/20,
+html:not(.dark) .border-amber-500\/10 {
+  border-color: #f0c96d !important;
+}
